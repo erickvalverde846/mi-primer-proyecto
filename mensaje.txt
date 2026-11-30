@@ -1,1 +1,2 @@
-Hola, bienvenido a mi proyecto.
+Bienvenido a mi proyecto web.
+Estamos aprendiendo Git y GitHub.

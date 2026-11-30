@@ -1,13 +1,40 @@
-## Tecnologías utilizadas
+# Mi primer proyecto web 🚀
 
+Bienvenido a mi primer proyecto de desarrollo web.
+
+## 📌 Descripción
+
+Proyecto creado para aprender Git, GitHub
+y desarrollo web.
+
+## 🛠️ Tecnologías
+
+- HTML5
+- CSS3
+- JavaScript
 - Git
 - GitHub
-- Visual Studio Code
 
-## Autor
+## 📂 Estructura del proyecto
 
-Mi primer proyecto de aprendizaje.
+mi-primer-proyecto/
+│
+├── index.html
+├── estilos.css
+├── contacto.html
+├── servicios.html
+└── README.md
 
-## Actualización desde GitHub
+## 🚀 Cómo utilizarlo
 
-Estoy aprendiendo a utilizar git pull.
+1. Clonar el repositorio.
+2. Abrir la carpeta en VS Code.
+3. Ejecutar index.html desde el navegador.
+
+## 👨‍💻 Autor
+
+Mi nombre
+
+## 📅 Estado
+
+Proyecto en desarrollo.
